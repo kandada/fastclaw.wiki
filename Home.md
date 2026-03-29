@@ -1,6 +1,6 @@
 # FastClaw Wiki
 
-> 🚀 FastClaw - 一个轻量但强大的龙虾！ 一个自主智能助手，让你拥有真正属于自己的 AI Agent
+> 🚀 FastClaw - a python-based light but strong lobster!  一个轻量但强大的龙虾！ 一个自主智能助手，让你拥有真正属于自己的 AI Agent
 
 ---
 
